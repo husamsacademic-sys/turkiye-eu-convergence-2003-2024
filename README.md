@@ -143,3 +143,8 @@ https://databank.worldbank.org/source/world-development-indicators
 ## Research Purpose
 
 This project aims to contribute to a clearer understanding of Türkiye's economic and digital development relative to EU countries through transparent data preparation, comparative indicators, and reproducible descriptive analysis.
+## Interactive Tableau Dashboard
+
+Explore the interactive visual analysis of economic and digital convergence between Türkiye and EU countries from 2003 to 2024.
+
+[View the Interactive Tableau Public Dashboard](https://public.tableau.com/app/profile/husam.sultan/viz/Turkey-EU-Economic-Digital-Convergence-2003-2024/)
