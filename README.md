@@ -10,16 +10,16 @@ The objective is to explore areas of convergence and divergence between Türkiye
 
 ## Research Scope
 
-- **Period:** 2003–2024
-- **Countries:** Türkiye and 27 EU member states (28 countries in total)
-- **Data source:** World Bank – World Development Indicators (WDI)
-- **Approach:** Descriptive and comparative analysis
+- Period: 2003–2024
+- Countries: Türkiye and 27 EU member states (28 countries in total)
+- Data source: World Bank – World Development Indicators (WDI)
+- Approach: Descriptive and comparative analysis
 
 ### Analytical Groups
 
-- **Türkiye:** Türkiye.
-- **EU Emerging:** 13 EU countries.
-- **EU Developed:** 14 EU countries.
+- Türkiye: Türkiye.
+- EU Emerging: 13 EU countries.
+- EU Developed: 14 EU countries.
 
 These groups are analytical classifications based on EU accession timing and are not official World Bank classifications.
 
@@ -53,9 +53,9 @@ European group averages are calculated as simple, unweighted averages of country
 
 Between 2003 and 2024, GDP per capita (PPP) increased by:
 
-- **Türkiye:** 136.99%
-- **EU Emerging:** 79.48%
-- **EU Developed:** 22.58%
+- Türkiye: 136.99%
+- EU Emerging: 79.48%
+- EU Developed: 22.58%
 
 Türkiye recorded the highest percentage increase among the three analytical groups over this period.
 
@@ -143,8 +143,9 @@ https://databank.worldbank.org/source/world-development-indicators
 ## Research Purpose
 
 This project aims to contribute to a clearer understanding of Türkiye's economic and digital development relative to EU countries through transparent data preparation, comparative indicators, and reproducible descriptive analysis.
+
 ## Interactive Tableau Dashboard
 
 Explore the interactive visual analysis of economic and digital convergence between Türkiye and EU countries from 2003 to 2024.
 
-[View the Interactive Tableau Public Dashboard](https://public.tableau.com/app/profile/husam.sultan/viz/Turkey-EU-Economic-Digital-Convergence-2003-2024/)
+[View the Interactive Tableau Public Dashboard](https://public.tableau.com/app/profile/husam.sultan/viz/Turkey-EU-Economic-Digital-Convergence-2003-2024/TurkeyEUConvergenceDashboard)
