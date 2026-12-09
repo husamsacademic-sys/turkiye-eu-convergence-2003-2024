@@ -1,0 +1,7 @@
+Analytical dimension,Indicator,WDI indicator code,Unit,Observed study period
+Economic convergence,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,Percent (%),2003–2024
+Economic convergence,"GDP per capita, PPP (constant 2021 international $)",NY.GDP.PCAP.PP.KD,2021 international dollars,2003–2024
+Export intensity,Exports of goods and services (% of GDP),NE.EXP.GNFS.ZS,Percent of GDP (%),2003–2024
+Digital development,Individuals using the Internet (% of population),IT.NET.USER.ZS,Percent of population (%),2003–2024
+Technology in exports,High-technology exports (% of manufactured exports),TX.VAL.TECH.MF.ZS,Percent of manufactured exports (%),2007–2024 (2003–2006 missing)
+Price stability,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,Annual percent change (%),2003–2024
