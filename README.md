@@ -1,151 +1,237 @@
 # Economic and Digital Convergence in Türkiye Compared with EU Countries (2003–2024)
 
-## Research Overview
+## 1. Research Overview
 
 This project presents a descriptive comparative analysis of economic and digital convergence in Türkiye relative to European Union (EU) countries over the period 2003–2024.
 
-Using data from the World Bank's World Development Indicators (WDI), the study examines changes in economic performance, trade, digital connectivity, technological exports, and price stability across three analytical groups.
+Using data from the World Bank's World Development Indicators (WDI), the study examines long-term developments in economic growth, income levels, international trade, digital connectivity, high-technology exports, and price stability across three analytical groups.
 
-The objective is to explore areas of convergence and divergence between Türkiye and EU country groups, identify long-term patterns, and highlight key structural differences.
+The study aims to identify areas of convergence and divergence between Türkiye and two groups of EU countries, examine long-term development patterns, and highlight key structural differences across economic and digital dimensions.
 
-## Research Scope
+## 2. Research Problem
 
-- Period: 2003–2024
-- Countries: Türkiye and 27 EU member states (28 countries in total)
-- Data source: World Bank – World Development Indicators (WDI)
-- Approach: Descriptive and comparative analysis
+Over the period 2003–2024, Türkiye experienced significant economic and digital transformations, reflected in economic growth, expanding internet access, and changes in its trade and technological export structure.
+
+However, improvements in economic and digital indicators do not necessarily imply convergence with European economies. A country may make substantial progress in certain dimensions of development while persistent gaps remain in others.
+
+The central research problem is therefore to assess whether Türkiye's economic and digital progress has translated into a reduction in development gaps relative to two groups of EU countries, or whether convergence has remained uneven across different dimensions.
+
+The study addresses this problem through a comparative examination of economic performance, income levels, trade intensity, digital connectivity, technological exports, and price stability.
+
+## 3. Main Research Question
+
+**To what extent has Türkiye achieved economic and digital convergence with the emerging and developed EU country groups during 2003–2024, and what are the main areas of convergence and divergence?**
+
+## 4. Research Sub-Questions
+
+The main research question is addressed through six analytical sub-questions:
+
+1. **Income convergence:** To what extent has Türkiye narrowed the gap in GDP per capita (PPP) relative to the two EU groups?
+
+2. **Economic growth:** How has Türkiye's annual economic growth performance compared with the averages of the two EU groups?
+
+3. **Trade integration:** To what extent has Türkiye's export intensity converged with that of the two EU groups?
+
+4. **Digital convergence:** To what extent has Türkiye reduced the gap in internet usage relative to the two EU groups?
+
+5. **Technological competitiveness:** To what extent has Türkiye approached the EU groups in the share of high-technology exports?
+
+6. **Price stability:** How has Türkiye's inflation performance evolved compared with the two EU groups?
+
+## 5. Research Scope
+
+- **Period:** 2003–2024
+- **Countries:** Türkiye and 27 EU member states (28 countries in total).
+- **Data source:** World Bank – World Development Indicators (WDI).
+- **Research approach:** Descriptive and comparative analysis.
 
 ### Analytical Groups
 
-- Türkiye: Türkiye.
-- EU Emerging: 13 EU countries.
-- EU Developed: 14 EU countries.
+The 28 countries are organized into three analytical groups:
 
-These groups are analytical classifications based on EU accession timing and are not official World Bank classifications.
+- **Türkiye:** Türkiye.
+- **EU Emerging:** 13 EU member states.
+- **EU Developed:** 14 EU member states.
 
-## Indicators
+These groups are analytical classifications based on the timing of EU accession. They are not official World Bank classifications.
+
+## 6. Indicators
 
 The analysis covers six indicators:
 
-1. GDP growth (annual %).
-2. GDP per capita, PPP (constant 2021 international $).
-3. Exports of goods and services (% of GDP).
-4. Individuals using the Internet (% of population).
-5. High-technology exports (% of manufactured exports).
-6. Inflation, consumer prices (annual %).
+| Indicator | Description |
+|---|---|
+| GDP Growth | Annual percentage growth of GDP. |
+| GDP per Capita (PPP) | GDP per capita, PPP (constant 2021 international dollars). |
+| Export Intensity | Exports of goods and services as a percentage of GDP. |
+| Internet Usage | Individuals using the Internet as a percentage of the population. |
+| High-Technology Exports | High-technology exports as a percentage of manufactured exports. |
+| Inflation | Inflation, consumer prices (annual percentage). |
 
-## Methodology
+## 7. Methodology
 
-The study follows a descriptive comparative approach:
+The study follows a descriptive comparative approach consisting of the following stages:
 
-- Data preparation and validation.
-- Reshaping the original dataset into a long analytical format.
-- Calculating annual group averages.
-- Comparing selected benchmark years (2003, 2013, and 2024).
-- Measuring changes over the study period.
-- Exploring correlations between Internet use and GDP per capita.
+1. Data preparation and validation.
+2. Reshaping the original country-level dataset into a long analytical format.
+3. Calculating annual group averages.
+4. Comparing selected reference years (2003, 2013, and 2024).
+5. Measuring changes over the study period.
+6. Examining the relationship between internet usage and GDP per capita (PPP).
+7. Comparing Türkiye's performance with the two EU analytical groups across the six indicators.
 
-European group averages are calculated as simple, unweighted averages of country-level observations. The analysis does not establish causal relationships.
+European group averages are calculated as simple, unweighted averages of available country-level observations. Missing values are not replaced with zeros or artificially imputed.
 
-## Key Findings
+The analysis is descriptive and does not establish causal relationships.
 
-### 1. GDP per Capita
+## 8. Data Processing and Validation
+
+The original dataset contains 168 country-indicator records, covering 28 countries and six indicators over the study period.
+
+The data preparation process included:
+
+- Checking the structure and consistency of the original dataset.
+- Organizing countries into the three analytical groups.
+- Identifying missing observations.
+- Checking for duplicate country-indicator records.
+- Preserving missing values without replacing them with zeros.
+- Preparing the dataset for comparative and time-series analysis.
+
+The analytical process maintains transparency regarding data availability and the calculation of group averages.
+
+## 9. Analytical Results and Answers to Research Questions
+
+### 9.1 Income Convergence: GDP per Capita (PPP)
+
+**Research question:** To what extent has Türkiye narrowed the income gap relative to the two EU groups?
 
 Between 2003 and 2024, GDP per capita (PPP) increased by:
 
-- Türkiye: 136.99%
-- EU Emerging: 79.48%
-- EU Developed: 22.58%
+| Analytical Group | Percentage Increase |
+|---|---:|
+| Türkiye | 136.99% |
+| EU Emerging | 79.48% |
+| EU Developed | 22.58% |
 
-Türkiye recorded the highest percentage increase among the three analytical groups over this period.
+**Answer and interpretation:**
 
-### 2. Economic Growth
+Türkiye recorded the highest percentage increase in GDP per capita (PPP) among the three analytical groups during the study period.
 
-Türkiye's annual GDP growth exceeded the EU Emerging group average in 18 out of 22 years and the EU Developed group average in 20 out of 22 years.
+This indicates substantial relative improvement in Türkiye's income trajectory. However, a higher percentage increase does not necessarily mean that the absolute income gap has disappeared or narrowed. The actual income levels and differences between groups must also be considered.
 
-### 3. Digital Connectivity
+### 9.2 Economic Growth Performance
 
-Internet usage increased substantially across all groups between 2003 and 2024:
+**Research question:** How did Türkiye's economic growth compare with the two EU groups?
 
-| Group | 2003 | 2024 |
+The analysis shows that Türkiye's annual GDP growth rate exceeded:
+
+- The EU Emerging group average in 18 out of 22 years.
+- The EU Developed group average in 20 out of 22 years.
+
+**Answer and interpretation:**
+
+Türkiye demonstrated relatively strong economic growth performance, exceeding the average growth rates of both EU groups in most years.
+
+However, stronger annual growth does not automatically translate into convergence in income levels or economic stability. Growth performance and development levels represent different dimensions of economic convergence.
+
+### 9.3 Digital Convergence: Internet Usage
+
+**Research question:** To what extent has Türkiye reduced the digital connectivity gap?
+
+Internet usage evolved as follows:
+
+| Analytical Group | 2003 | 2024 |
 |---|---:|---:|
 | Türkiye | 12.33% | 87.31% |
 | EU Emerging | 27.64% | 89.66% |
 | EU Developed | 48.50% | 93.90% |
 
-Türkiye narrowed its Internet-use gap with both EU groups considerably.
+**Answer and interpretation:**
 
-### 4. High-Technology Exports
+Türkiye experienced substantial growth in internet usage between 2003 and 2024.
 
-Türkiye's high-technology exports as a share of the corresponding EU group averages increased between 2007 and 2024.
+The difference between Türkiye and the EU Emerging group declined from 15.31 percentage points to 2.35 percentage points. The gap with the EU Developed group also narrowed considerably, from 36.17 to 6.59 percentage points.
 
-In 2024, Türkiye's indicator value reached approximately 28.76% of the EU Emerging average and 28.89% of the EU Developed average.
+These findings indicate significant digital convergence in terms of internet access and population-level connectivity.
 
-The comparison period for this indicator begins in 2007 because earlier observations are unavailable in the dataset.
+### 9.4 Technological Competitiveness: High-Technology Exports
 
-### 5. Inflation
+**Research question:** To what extent has Türkiye approached the two EU groups in high-technology export performance?
 
-Inflation remained a major point of divergence.
+The comparison covers 2007–2024 because earlier observations are unavailable in the dataset.
 
-In 2024, Türkiye's annual consumer price inflation was 58.51%, compared with 2.67% for EU Emerging and 2.33% for EU Developed.
+In 2024, Türkiye's high-technology export indicator was equivalent to:
 
-### 6. Export Intensity
+- 28.76% of the EU Emerging group average.
+- 28.89% of the EU Developed group average.
 
-Exports of goods and services as a percentage of GDP increased across the EU groups, while Türkiye recorded a more moderate change:
+**Answer and interpretation:**
 
-| Group | 2003 | 2024 |
+Despite developments in other economic and digital dimensions, Türkiye continued to exhibit a substantial gap in the share of high-technology exports relative to both EU groups.
+
+This suggests that improvements in digital connectivity have not been accompanied by an equivalent level of convergence in this particular dimension of technological export competitiveness.
+
+### 9.5 Price Stability: Inflation
+
+**Research question:** How has Türkiye's price stability evolved relative to the two EU groups?
+
+In 2024, annual consumer price inflation reached:
+
+| Analytical Group | Inflation Rate |
+|---|---:|
+| Türkiye | 58.51% |
+| EU Emerging | 2.67% |
+| EU Developed | 2.33% |
+
+**Answer and interpretation:**
+
+Inflation remained one of the most significant areas of divergence.
+
+Türkiye's inflation rate was substantially higher than the averages of both EU groups, indicating a considerable difference in price stability during 2024.
+
+This highlights an important structural challenge in Türkiye's economic convergence process.
+
+### 9.6 Trade Integration: Export Intensity
+
+**Research question:** To what extent has Türkiye's export intensity converged with the two EU groups?
+
+Exports of goods and services as a percentage of GDP evolved as follows:
+
+| Analytical Group | 2003 | 2024 |
 |---|---:|---:|
 | Türkiye | 23.19% | 27.57% |
 | EU Emerging | 47.60% | 71.98% |
 | EU Developed | 47.27% | 68.08% |
 
-## Correlation Analysis
+**Answer and interpretation:**
 
-An exploratory Pearson correlation analysis for 2011–2024 examined the relationship between group-level Internet use and GDP per capita (PPP):
+Export intensity increased substantially in both EU groups, while Türkiye recorded a more moderate change.
 
-- EU Developed: 0.948
-- EU Emerging: 0.981
-- Türkiye: 0.963
+By 2024, Türkiye's exports-to-GDP ratio remained considerably below the averages of both groups, indicating that convergence in trade intensity was limited over the study period.
 
-These correlations indicate strong positive associations, but they should not be interpreted as evidence of causation. Shared time trends may influence the observed relationships.
+This comparison concerns exports relative to GDP rather than absolute export values.
 
-## Data Availability and Limitations
+## 10. Exploratory Correlation Analysis
 
-- The original dataset contains 168 country-indicator records and 22 annual observations per record.
-- High-technology export observations are unavailable for all countries from 2003 to 2006.
-- Missing observations were not replaced with zeros or imputed.
-- European group averages are unweighted.
-- The analysis is descriptive and does not establish causal relationships.
-- Findings depend on the availability and definitions of World Bank WDI indicators.
+To explore the relationship between digital connectivity and economic development, the study conducted an exploratory Pearson correlation analysis for the period 2011–2024.
 
-## Repository Contents
+The analysis examined the relationship between group-level internet usage and GDP per capita (PPP).
 
-| File | Description |
-|---|---|
-| `turkiye-eu-convergence-2003-2024.ipynb` | Jupyter Notebook containing the data preparation, validation, analysis, and results. |
-| `turkiye_eu_wdi_2003_2024.csv` | Original country-level WDI dataset. |
-| `indicator_metadata.csv` | Indicator definitions and analytical classifications. |
+| Analytical Group | Pearson Correlation |
+|---|---:|
+| Türkiye | 0.963 |
+| EU Emerging | 0.981 |
+| EU Developed | 0.948 |
 
-## Tools
+**Interpretation:**
 
-- Python
-- Pandas
-- NumPy
-- Jupyter Notebook
-- Kaggle
+All three groups exhibited strong positive correlations between internet usage and GDP per capita (PPP).
 
-## Data Source
+These findings indicate that higher internet usage and higher income levels moved together over the observed period.
 
-World Bank – World Development Indicators (WDI)
+However, the correlations should not be interpreted as evidence of causation. Shared time trends and other economic or structural factors may influence the observed relationships.
 
-https://databank.worldbank.org/source/world-development-indicators
+## 11. Overall Discussion and Main Findings
 
-## Research Purpose
+Taken together, the six indicators reveal an uneven pattern of economic and digital convergence in Türkiye relative to the two EU groups.
 
-This project aims to contribute to a clearer understanding of Türkiye's economic and digital development relative to EU countries through transparent data preparation, comparative indicators, and reproducible descriptive analysis.
-
-## Interactive Tableau Dashboard
-
-Explore the interactive visual analysis of economic and digital convergence between Türkiye and EU countries from 2003 to 2024.
-
-[View the Interactive Tableau Public Dashboard](https://public.tableau.com/app/profile/husam.sultan/viz/Turkey-EU-Economic-Digital-Convergence-2003-2024/TurkeyEUConvergenceDashboard)
